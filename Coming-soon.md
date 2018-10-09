@@ -1,5 +1,3 @@
-# Coming soon
-
 ### Multi Colyseus rooms
 In the current implementation v.1.2.1 we are using a single Colyseus Room for every player that connects to the game.
 Once we release the multiple Colyseus Rooms implementation each Phaser scene will be handled by (for now), a single Colyseus room. 
