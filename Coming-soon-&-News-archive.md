@@ -3,7 +3,7 @@
 #### Next release (1.2.7):
 + Game Chat - General, by room, and private messages.
 
-## News
+## News archive
 
 #### March 27, 2019:
 So far it's been hard to make the change rooms work properly now that we have the P2.World involved since for example I need to remove the players body when they leave the room, between other things. Also, I've had to update the maps JSON to properly work in the P2.World, and now I think I need to update some data in the sample DB dump (for example the scenes return points).
