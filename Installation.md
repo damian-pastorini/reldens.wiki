@@ -87,6 +87,19 @@ ENGINE=InnoDB
 ;
 ```
 
+Here's the INSERT to create the example scenes:
+```mysql
+INSERT INTO `scenes` (`id`, `name`, `scene_map`, `image`, `collisions`, `layers`, `return_positions`) VALUES
+	(1, 'Town', 'town', 'town', '[{"L":6,"C":"btw","A":0,"B":1021},{"L":7,"C":"btw","A":105,"B":110},{"L":7,"C":"btw","A":125,"B":130},{"L":7,"C":"btw","A":145,"B":150},{"L":7,"C":"btw","A":165,"B":170},{"L":7,"C":"btw","A":207,"B":207},{"L":7,"C":"btw","A":226,"B":228},{"L":7,"C":"btw","A":245,"B":249},{"L":7,"C":"btw","A":264,"B":270},{"L":7,"C":"btw","A":284,"B":290},{"L":7,"C":"btw","A":304,"B":310},{"L":7,"C":"btw","A":324,"B":330},{"L":7,"C":"btw","A":344,"B":350},{"L":7,"C":"btw","A":1661,"B":1663},{"L":8,"C":"btw","A":5,"B":25},{"L":9,"C":"btw","A":213,"B":215},{"L":9,"C":"btw","A":233,"B":256},{"L":9,"C":"btw","A":273,"B":296}]', '{"collider":[6,8,9],"main":7,"change_points":[{"i":167,"n":"House_1"},{"i":168,"n":"House_1"},{"i":367,"n":"House_2"}]}', '[{"P":"House_1","X":224,"Y":280,"D":"down","De":1},{"P":"House_2","X":657,"Y":494,"D":"down"}]'),
+	(2, 'House_1', 'house-1', 'house', '[{"L":1,"C":"btw","A":0,"B":100},{"L":2,"C":"exc","A":[-1, 67, 68, 69]}]', '{"collider":[2,3],"main":1,"change_points":[{"i":2684354609,"n":"Town"}],"animations":[2]}', '[{"X":256,"Y":352,"D":"up","De":1}]'),
+	(3, 'House_2', 'house-2', 'house', '[{"L":1,"C":"exc","A":[-1]},{"L":2,"C":"exc","A":[-1,117,118,146,147]}]', '{"collider":[2],"main":1,"change_points":[{"i":2684354609,"n":"Town"}],"animations":[2]}', '[{"X":256,"Y":384,"D":"up","De":1}]');
+```
+
+The user.state should be:
+```mysql
+UPDATE users set state = '{"scene":"Town","x":"511.99","y":"450.94","dir":"down"}' WHERE username = '[YOUR-USERNAME-HERE]';
+```
+
 ##### Fields description:
 
 In the scenes entity, the scene_map field will be the json file for the exported tiled map.
@@ -167,3 +180,5 @@ Will be:
 ]
 ```
 Note: the D=1, is to specified the default initial position.
+
+
