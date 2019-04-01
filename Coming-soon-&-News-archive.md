@@ -1,7 +1,9 @@
-## Coming soon
+## Coming soon!
 
 #### Next release (1.2.7):
 + Game Chat - General, by room, and private messages.
++ Server collisions fix to perfectly match game graphics.
++ Colyseus upgrade to v0.10.x
 
 ## News archive
 
