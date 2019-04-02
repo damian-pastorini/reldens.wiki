@@ -1,9 +1,11 @@
 ## Coming soon!
 
 #### Next release (1.2.7):
-+ Game Chat - General, by room, and private messages.
 + Server collisions fix to perfectly match game graphics.
 + Colyseus upgrade to v0.10.x
++ Game Chat - General, by room, and private messages.
+
+##### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News archive
 
