@@ -11,7 +11,7 @@
 ## News!
 
 #### April 4, 2019:
-We are preparing to make this project real! I'm working on the new image and website which are [coming soon](https://www.dwdeveloper.com/reldens/ "Reldens - Coming soon!"){:target="_blank"}.
+We are preparing to make this project real! I'm working on the new image and website which are [coming soon](https://www.dwdeveloper.com/reldens/ "Reldens - Coming soon!").
 The first demo for our current version 1.2.6 is available in [dev.reldens.com](https://dev.reldens.com/ "dev.reldens.com"), unfortunately it seems to be quite unstable and the lag is making the movement really bad, so I need to work in a better server (since that's a really basic one, and I'm guessing that's the main deal), and also start to work on the data optimization. For now, if you get an application error, please just re-try, it will work eventually.
 
 #### March 31, 2019:
