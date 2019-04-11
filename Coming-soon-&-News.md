@@ -1,5 +1,7 @@
 ## Coming soon!
 
+<a href="https://www.twentymilliseconds.com/post/correlation-frame-rate-rating" target="_blank">twentymilliseconds.com</a>
+
 #### Next release (1.2.7):
 + Server collisions fix to perfectly match game graphics.
 + Colyseus upgrade to v0.10.x
