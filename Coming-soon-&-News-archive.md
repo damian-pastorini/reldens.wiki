@@ -8,17 +8,22 @@
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
-## News archive
+## News!
+
+#### March 31, 2019:
+After a considerable time I'm really happy to release v1.2.6!
+This release includes the game-world implementation on the server to avoid possible client-hacks, which is a huge deal on multi-player games. So far the collisions implementation still needs some work to perfectly match the game graphics, but I'm hopping to make it better for the next release.
+From now on the plan is to get the new versions done faster than this one!
 
 #### March 27, 2019:
 So far it's been hard to make the change rooms work properly now that we have the P2.World involved since for example I need to remove the players body when they leave the room, between other things. Also, I've had to update the maps JSON to properly work in the P2.World, and now I think I need to update some data in the sample DB dump (for example the scenes return points).
 I'm including all my updates in the v1.2.6rc branch, I'm looking to fix the change scene as soon as possible.
 
 #### March 8, 2019:
-Close to launch 1.2.6, you will find a new RC branch. Note the client prediction part will be a future feature and for now we will only have the server side movement to avoid hacks. The biggest pending modification that's keeping the branch to be merged is to make the scene chage happen on the server, and for last some minor modifications to fix the current test maps.
+Close to launch 1.2.6, you will find a new RC branch. Note the client prediction part will be a future feature and for now we will only have the server side movement to avoid hacks. The biggest pending modification that's keeping the branch to be merged is to make the scene change happen on the server, and for last some minor modifications to fix the current test maps.
 
 #### Feb 19, 2019:
 Preparing a Vagrant VM ready to run the project (considering I've broke my environment after update the Node version, and also because there are a lot of updates on Phaser and Colyseus).
 
 #### Feb 13, 2019:
-I've been a bit short on time to continue with the project (considerign it's free), but for sure I'll continue with it over the next months, so keep in touch!
+I've been a bit short on time to continue with the project (considering it's free), but for sure I'll continue with it over the next months, so keep in touch!
