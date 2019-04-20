@@ -1,7 +1,9 @@
 ## Coming soon!
 
 #### Next release (1.2.7):
-+ Server collisions fix to perfectly match game graphics.
++ Modifications to easily work in multiple environments (had to change the config files to make them work with Heroku). **[DONE]**.
++ Included the "dist" folder in GIT. **[DONE]**.
++ Server collisions fix to perfectly match game graphics. **[WORK IN PROGRESS]**.
 + Colyseus upgrade to v0.10.x
 + Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed).
 + Game Chat - General, by room, and private messages.
@@ -9,6 +11,11 @@
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
+
+#### April 19, 2019:
+Work in progress related to the demo server (still giving some lag issues).
+Applied some modifications for easier environment deployments.
+Holidays starting next week so I'll see you on my return next month!
 
 #### April 11, 2019:
 We are preparing to make this project real! I'm working on the new image and website which are [coming soon](https://www.dwdeveloper.com/reldens/ "Reldens - Coming soon!").
