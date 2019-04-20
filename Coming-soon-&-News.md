@@ -15,6 +15,7 @@
 #### April 19, 2019:
 Work in progress related to the demo server (still giving some lag issues).
 Applied some modifications for easier environment deployments.
+Check the last updates in the [version branch 1.2.7](https://github.com/damian-pastorini/reldens/tree/1.2.7).
 Holidays starting next week so I'll see you on my return next month!
 
 #### April 11, 2019:
