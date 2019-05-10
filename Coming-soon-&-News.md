@@ -12,6 +12,9 @@
 
 ## News!
 
+#### May 10, 2019:
+Back from holidays, moved to Spain, a lot of personal stuff kept me busy to continue with the project but now I'm looking to get back on track.
+
 #### April 19, 2019:
 Work in progress related to the demo server (still giving some lag issues).
 Applied some modifications for easier environment deployments.
