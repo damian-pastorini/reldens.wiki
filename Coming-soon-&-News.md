@@ -12,6 +12,9 @@
 
 ## News!
 
+#### June 4, 2019:
+Training myself on ES6 and TS to upgrade the project, the new version release is quite delayed by now but it's still ongoing hope to get it soon.
+
 #### May 10, 2019:
 Back from holidays, moved to Spain, a lot of personal stuff kept me busy to continue with the project but now I'm looking to get back on track.
 
