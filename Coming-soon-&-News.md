@@ -12,6 +12,9 @@
 
 ## News!
 
+#### June 13, 2019:
+Quick update, maps limits were wrong and the town map json file had some wrong transparent objects as well, that said... one issue less! 😄 Now it's time to upgrade Colyseus!
+
 #### June 12, 2019:
 Slowly but surely I've started to push some changes into the next release branch. The main issue with the server collisions on the server seems to be with the maps borders (work in progress), and in the default map (town), the tree on the left seems to have two extra points of collision at the top (by now, I think the layers in the map JSON are the problem), I will give if a few tries on it but if I can't getting fixed easily I'll move on to get the last Colyseus update and push the new release.
 
