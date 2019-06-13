@@ -3,8 +3,8 @@
 #### Next release (1.2.7):
 + Modifications to easily work in multiple environments (had to change the config files to make them work with Heroku). **[DONE]**.
 + Included the "dist" folder in GIT. **[DONE]**.
-+ Server collisions fix to perfectly match game graphics. **[WORK IN PROGRESS]**.
-+ Colyseus upgrade to v0.10.x
++ Server collisions fix to perfectly match game graphics. **[DONE]**.
++ Colyseus upgrade to v0.10.x. **[WORK IN PROGRESS]**.
 + Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed).
 + Game Chat - General, by room, and private messages.
 
