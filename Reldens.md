@@ -9,6 +9,8 @@ I've always loved the idea of create my own games and I've started to do it long
 When I've started to see all the required stuff that I'd needed to learn and all the challenges it has, like avoid been hacked or LAG (stuff you don't care on a single player offline game), I've decided to create a tool using stardard and crosss-devices encoding to make the project developer friendly, easy to upgrade, and that can grow along with the tecnology advances.
 
 
+## Don't forget to visit!
+
 * [Coming soon & News!](https://github.com/damian-pastorini/reldens/wiki/Coming-soon-&-News)
 * [Change Log](https://github.com/damian-pastorini/dwdgame/wiki/Change-Log)
 * [Installation](https://github.com/damian-pastorini/dwdgame/wiki/Installation)
