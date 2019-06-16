@@ -1,3 +1,14 @@
+### 2.0.1
++ Minor fix and version fix on package.
+
+### 2.0.0
++ Colyseus upgrade to v0.10.x.
+
+### 1.2.7
++ Modifications to easily work in multiple environments (had to change the config files to make them work with Heroku).
++ Included the "dist" folder in GIT.
++ Server collisions fix to perfectly match game graphics.
+
 ### 1.2.6
 + P2world implementation on server side.
 + Client movement and impact calculations on server side as authority to avoid possible client-hacks.
