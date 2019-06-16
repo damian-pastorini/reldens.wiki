@@ -22,3 +22,4 @@ Slowly but surely I've started to push some changes into the next release branch
 
 #### June 4, 2019:
 Training myself on ES6 and TS to upgrade the project, the new version release is quite delayed by now but it's still ongoing hope to get it soon.
+#### [Looking for old news?](https://github.com/damian-pastorini/reldens/wiki/News-Archive)
