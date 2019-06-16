@@ -1,16 +1,15 @@
 ## Coming soon!
 
-#### Next release (1.2.7):
-+ Modifications to easily work in multiple environments (had to change the config files to make them work with Heroku). **[DONE]**.
-+ Included the "dist" folder in GIT. **[DONE]**.
-+ Server collisions fix to perfectly match game graphics. **[DONE]**.
-+ Colyseus upgrade to v0.10.x. **[WORK IN PROGRESS]**.
+#### Next release (2.1.0):
 + Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed).
 + Game Chat - General, by room, and private messages.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
+
+#### June 16, 2019:
+Alright! Colyseus 0.10.x upgrade complete and working! Additionally Since that's a big change and the project is having real progress from now on I've decided so follow up on SEMVER guidelines and moved to version 2.x.
 
 #### June 14, 2019:
 Ok, hold on for a bit please Colyseus upgrade will take some time, the client side changed a lot. Work in progress...
