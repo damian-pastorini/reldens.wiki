@@ -5,9 +5,9 @@ For example:
 ```
 Vagrant.configure("2") do |config|
     config.vm.box = "ubuntu/bionic64"
-    config.vm.hostname = "dwdgame"
+    config.vm.hostname = "reldens"
     config.vm.network "private_network", ip: "192.168.33.55"
-    config.vm.synced_folder "./src", "/home/vagrant/dwdgame"
+    config.vm.synced_folder "./src", "/home/vagrant/reldens"
 end
 ```
 
@@ -17,7 +17,7 @@ For that matter, you will need to create a folder outside the shared one, like:
 
 Then copy the package file:
 
-`$ cp /home/vagrant/dwdgame/package.json /home/vagrant/noderun/package.json`
+`$ cp /home/vagrant/reldens/package.json /home/vagrant/noderun/package.json`
 
 Go into the folder and run the installer there:
 
@@ -25,7 +25,7 @@ Go into the folder and run the installer there:
 
 For last copy or move the `node_modules` into the shared folder:
 
-`$ cp -R /home/vagrant/noderun/node_modules /home/vagrant/dwdgame/`
+`$ cp -R /home/vagrant/noderun/node_modules /home/vagrant/reldens/`
 
 
 Then you will be able to just run `npm start` to run the project.
