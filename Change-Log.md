@@ -1,3 +1,6 @@
+### 2.0.2
++ Removed console.log from client side.
+
 ### 2.0.1
 + Minor fix and version fix on package.
 
