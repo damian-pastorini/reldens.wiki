@@ -1,12 +1,16 @@
 ## Coming soon!
 
 #### Next release (2.1.0):
++ Bug fix for second client connection.
 + Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed).
 + Game Chat - General, by room, and private messages.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
+
+#### June 16, 2019:
+*** Alright! Colyseus 0.10.x upgrade complete and ALMOST 😛 working! Just saw an issue on the second client connection not seeing the first client. Is too late now 😴 so I'll fix it tomorrow 😄.
 
 #### June 16, 2019:
 Alright! Colyseus 0.10.x upgrade complete and working! Additionally Since that's a big change and the project is having real progress from now on I've decided so follow up on SEMVER guidelines and moved to version 2.x.
