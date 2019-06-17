@@ -9,6 +9,9 @@
 
 ## News!
 
+#### June 17, 2019:
+Now it's working! 😄 give it a try! dev.reldens.com
+
 #### June 16, 2019:
 *** Alright! Colyseus 0.10.x upgrade complete and ALMOST 😛 working! Just saw an issue on the second client connection not seeing the first client. Is too late now 😴 so I'll fix it tomorrow 😄.
 
