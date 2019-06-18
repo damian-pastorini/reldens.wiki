@@ -1,8 +1,10 @@
 ## Coming soon!
 
+#### Next minor release (2.0.5):
++ Code refactor and change scene / rooms bug fix.
+
 #### Next release (2.1.0):
-+ Bug fix for second client connection.
-+ Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed).
++ Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed). I'll check Phaser DOM for this.
 + Game Chat - General, by room, and private messages.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
