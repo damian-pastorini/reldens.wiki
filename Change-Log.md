@@ -1,3 +1,9 @@
+### 2.0.4
++ Version update, doc changed and minor fixes.
+
+### 2.0.3
++ Docs changed and minor fixes.
+
 ### 2.0.2
 + Removed console.log from client side.
 
