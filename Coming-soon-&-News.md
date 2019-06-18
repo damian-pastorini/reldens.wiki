@@ -11,6 +11,9 @@
 
 ## News!
 
+#### June 18, 2019:
+Found an issue on rooms change with the bodies index 😞, the modifications in progress will fix it.
+
 #### June 17, 2019:
 Now it's working! 😄 give it a try! dev.reldens.com
 
