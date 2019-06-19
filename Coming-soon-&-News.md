@@ -1,15 +1,16 @@
 ## Coming soon!
 
-#### Next minor release (2.0.5):
-+ Code refactor and change scene / rooms bug fix.
-
 #### Next release (2.1.0):
++ Code re-factorization.
 + Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed). I'll check Phaser DOM for this.
 + Game Chat - General, by room, and private messages.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
+
+#### June 19, 2019:
+Fixed the P2world body issues, last version seems to be working really good, hope you like it and hope not to find anymore issues like the last one. In the next release I'll focus on get some code improvements and start to put new features.
 
 #### June 18, 2019:
 Found an issue on rooms change with the bodies index 😞, the modifications in progress will fix it.
