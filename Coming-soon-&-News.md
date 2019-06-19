@@ -16,7 +16,7 @@ Fixed the P2world body issues, last version seems to be working really good, hop
 Found an issue on rooms change with the bodies index 😞, the modifications in progress will fix it.
 
 #### June 17, 2019:
-Now it's working! 😄 give it a try! dev.reldens.com
+Now it's working! 😄 give it a try! https://reldens.herokuapp.com/
 
 #### June 16, 2019:
 *** Alright! Colyseus 0.10.x upgrade complete and ALMOST 😛 working! Just saw an issue on the second client connection not seeing the first client. Is too late now 😴 so I'll fix it tomorrow 😄.
