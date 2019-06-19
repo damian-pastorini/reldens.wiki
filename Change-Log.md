@@ -1,3 +1,7 @@
+### 2.0.5
++ Fixed horrible bug with the P2world bodies.
++ Code improvements.
+
 ### 2.0.4
 + Version update, doc changed and minor fixes.
 
