@@ -1,10 +1,11 @@
 ## Coming soon!
 
 #### Next release (2.1.0):
-+ Code re-factorization.
-+ Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed). I'll check Phaser DOM for this.
-+ Game Chat - General, by room, and private messages.
-+ Phaser 3 upgrade to last version.
++ Code re-factorization. **[WORK IN PROGRESS]**.
++ Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed). I'll check Phaser DOM for this. **[WORK IN PROGRESS]**.
++ Game Chat - General, by room, and private messages. **[WORK IN PROGRESS]**.
++ Fix some TODO's. **[DONE]**.
++ Phaser 3 upgrade to last version. **[DONE]**.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
