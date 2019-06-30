@@ -25,3 +25,4 @@
 * Start to work on the server administration system, the back-end for the game.
 * Implement users permissions system.
 * Create features in order to make the platform available only for non-developers to use it.
+* Implement client side prediction to avoid possible lag issues.
