@@ -11,6 +11,9 @@
 
 ## News!
 
+#### June 30, 2019:
+Since the code modifications I'm making on the client are considerable mayor and making it incompatible with previous version I'm considering to release it as first version 3.0.0. But for that I'll include the new assets which will probably be the finals.
+
 #### June 19, 2019:
 Fixed the P2world body issues, last version seems to be working really good, hope you like it and hope not to find anymore issues like the last one. In the next release I'll focus on get some code improvements and start to put new features.
 
