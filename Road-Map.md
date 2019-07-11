@@ -1,7 +1,3 @@
-## What's next?
-
-***
-
 ## Phase 1 - Basic game features
 
 #### Release 3.x
@@ -23,7 +19,9 @@
 * Implement equipment system (equip will be an specific item type).
 * Re-implement Facebook and Google login.
 
+
 ***
+
 
 ## Phase 2 - First game and site
 
@@ -37,7 +35,9 @@
 * Code examples.
 * Showroom.
 
+
 ***
+
 
 ## Phase 3 - Platform backend and new features
 
@@ -46,7 +46,9 @@
 * Create server administration system, the back-end for the game and move all the game configurations to the database.
 * Implement users permissions system.
 
+
 ***
+
 
 ## Phase 4 - Future of the project
 
