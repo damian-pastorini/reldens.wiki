@@ -19,9 +19,19 @@
 * Implement equipment system (equip will be an specific item type).
 * Re-implement Facebook and Google login.
 
+
+***
+
+#### First game implementation!
+
+***
+
+#### Release 6.x
+* Analyze and implement "Quests" system.
+* Full documentation.
+
 #### Next
 * I'm still thinking if will be worth it to move to TS.
-* Analyze and implement "Quests" system.
 * Start to work on the server administration system, the back-end for the game.
 * Implement users permissions system.
 * Create features in order to make the platform available only for non-developers to use it.
