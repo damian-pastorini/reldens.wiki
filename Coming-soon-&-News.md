@@ -4,7 +4,7 @@
 + Code re-factorization. A good re-factorization in which we will try to make a better clean integration for Colyseus + Phaser, and also we will try to fix all the @TODO's marked over time. **[DONE]**.
 + Improve graphics and fix animation issue. **[WORK IN PROGRESS]**.
 + Basic game layout modifications to work cross-resolutions (the current example is a fixed size and the movement buttons are miss placed). **[DONE]**.
-+ Game Chat - General, by room, and private messages. **[WORK IN PROGRESS]**.
++ Game Chat - General, by room, and private messages. **[DONE]**.
 + Phaser 3 upgrade to last version. **[DONE]**.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
