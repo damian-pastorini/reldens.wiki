@@ -11,6 +11,9 @@
 
 ## News!
 
+#### July 12, 2019:
+Chat feature was implemented in v3, so the only pending task before this huge release is the new graphics set! Only one to go!
+
 #### July 3, 2019:
 With the last modifications I've got fixed a lot of the TODO's for now just keep the ones related to future features.
 There's a new GameClient class and the IU inside the game is now under Phaser DOM so the objects get the same behavior as the game box. You can give it a try if you get the v3.0.0 branch.
