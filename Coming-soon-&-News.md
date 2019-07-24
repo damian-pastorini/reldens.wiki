@@ -11,6 +11,11 @@
 
 ## News!
 
+#### July 24, 2019:
+V3 is almost ready! checkout the branch v3.0.0 to see what's coming!
+Additionally we published a small tool to merge multiple images from a single tileset and optimize it:
+[Tiled Map Optimizer](https://www.dwdeveloper.com/tiled-map-optimizer/)
+
 #### July 12, 2019:
 Chat feature was implemented in v3, so the only pending task before this huge release is the new graphics set! Only one to go!
 
