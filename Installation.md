@@ -1,3 +1,6 @@
+## UPDATED FOR V3.0.0
+
+
 ## Setup local configuration files
 
 * The main configuration file for your database is:
