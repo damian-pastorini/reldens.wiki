@@ -11,15 +11,11 @@
 
 ## News!
 
+#### August 11, 2019:
+Version 3 is here!!! Give it a try: https://reldens.herokuapp.com and don't forget to check the new documentation: https://github.com/damian-pastorini/reldens/wiki/Installation and https://github.com/damian-pastorini/reldens/wiki/How-To
+Hope you like it!
+
 #### August 1, 2019:
 Prepare your self! Today I've pushed a lot of changes! Fully modified the database and fixed some issues with the tilesets with animations.
-
-#### July 30, 2019:
-Just finished with the new graphics! Still need to do some minor fixes and some tests but I hope to release v3 next weekend! I will update the documentation since there are a lot of changes everywhere and be careful because the database structure along with all the test data will change (I'll create the migration scripts over next days). If time allow it the new site will be release as well.
-
-#### July 24, 2019:
-V3 is almost ready! checkout the branch v3.0.0 to see what's coming!
-Additionally we published a small tool to merge multiple images from a single tileset and optimize it:
-[Tiled Map Optimizer](https://www.dwdeveloper.com/tiled-map-optimizer/)
 
 #### [Looking for old news?](https://github.com/damian-pastorini/reldens/wiki/News-Archive)
