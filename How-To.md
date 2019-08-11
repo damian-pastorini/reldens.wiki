@@ -42,4 +42,10 @@ Let's say you have both files for your map ready: `yourmap.json` and `yourmap.pn
 
 For that you need to run the following query (note: I'm not adding any extensions to the file names):
 
-`INSERT INTO scenes ('id', 'name', 'scene_map', 'scene_images') VALUES (NULL, 'YourMapName', 'yourmap', 'yourmap');`
+```INSERT INTO scenes ('id', 'name', 'scene_map', 'scene_images') VALUES (NULL, 'YourMapName', 'yourmap', 'yourmap');```
+
+Since the stage at we are with the project you have two options here:
+
+- Make this scene 
+
+Just with that you should be able to run the game with your 
