@@ -28,3 +28,18 @@ From this we have the following conventions:
 
 At this time you can use multiple images to create your maps, we will optimize everything after the maps were ready.
 
+### 3 - Optimize the map!
+
+At this point I've realized that have multiple images for a single tile set where I was using just a few parts of each was not the best, so I've decided to create an optimizer (since I didn't found anyone that do exactly what I needed).
+
+So all you need to do at this point is to drop your JSON file and all your images in the tilemap optimizer and get the optimized image and modified JSON file.
+
+That's it.
+
+### 2 - Prepare the database
+
+Let's say you have both files for your map ready: `yourmap.json` and `yourmap.png.` The first you need to create in the database is a new entry in the `scenes` table.
+
+For that you need to run the following query (note: I'm not adding any extensions to the file names):
+
+`INSERT INTO scenes ('id', 'name', 'scene_map', 'scene_images') VALUES (NULL, 'YourMapName', 'yourmap', 'yourmap');`
