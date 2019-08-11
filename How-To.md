@@ -66,3 +66,13 @@ After you got your tile index you only need to insert the change point like (not
 ```INSERT INTO scenes_change_points ('id', 'scene_id', 'tile_index', 'next_scene_id') VALUES (NULL, 1, 951, 2);```
 
 ### 5 - Configure return positions
+
+What are the return point? Basically are the initial scene position that depends on the previous scene.
+
+For example, if you are in the town and go the first house, the first house only has 1 return point saved since your are always coming from a single door in the town, but when you go out from the house 1 you will need to specified at which point of the town you are going, so there you will see two return positions for the town in the database: one is the default that will be always the house 1, and the other will be for the house two.
+
+To create these return positions you only need to specify the position in pixels, if it's the default position of the scene or not, and the scene where that position will be trigger.
+
+I'll improve this documentation over time so if you have questions about this just ping me on discord or send me an email.
+
+All for now!
