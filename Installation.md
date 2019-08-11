@@ -7,7 +7,7 @@
 
 `$ cp ./server/config/config.js.sample ./server/config/config.js`
 
-After this you will need to manually import the database dump like running in command line or with a MySQL client.
+After this you will need to manually import the database dump (like running in command line or with a MySQL client).
 
 The installation file is located in:
 
