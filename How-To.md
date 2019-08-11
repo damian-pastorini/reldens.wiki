@@ -44,8 +44,13 @@ For that you need to run the following query (note: I'm not adding any extension
 
 ```INSERT INTO scenes ('id', 'name', 'scene_map', 'scene_images') VALUES (NULL, 'YourMapName', 'yourmap', 'yourmap');```
 
+NOTE: I didn't even try, but for now just avoid using spaces or anything else but alfa-numeric for your scene name. I'll include an scene_label in the next release.
+
 Since the stage at we are with the project you have two options here:
 
-- Make this scene 
+- Make your new scene the default scene: just edit your `./server/config/config.js` file and set the proper info.
+- Edit the default "ReldensTown" scene change points in the database, to redirect the user to your new scene (see below how to manage the change points and the return positions in the database).
 
-Just with that you should be able to run the game with your 
+Just with that you should be able to run the game with your new scene.
+
+#### 3 - Configure change points and return positions
