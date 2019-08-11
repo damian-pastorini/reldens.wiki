@@ -1,3 +1,16 @@
+### 3.0.0
++ Fixed old TODO's and removed unused code.
++ Upgraded Colyseus 0.10.x.
++ Upgraded Phaser 3.18.
++ Improved configuration files.
++ Implemented db-migrate for database schema updates.
++ Added new fields for users data.
++ Implemented chat feature.
++ Improved collisions detection and implemented layers names convention.
++ Moved interface into Phaser DOM.
++ Implemented full new graphics set.
++ Included notes and new specifications for future implementations.
+
 ### 2.0.5
 + Fixed horrible bug with the P2world bodies.
 + Code improvements.
