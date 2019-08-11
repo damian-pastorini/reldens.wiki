@@ -6,3 +6,25 @@ In this section I will describe all the tools and the work process to create a n
 - Frame Extruder: https://github.com/lgibson02/FrameExtruder
 
 ## Game creation process
+
+### 1 - Create the maps!
+
+I've been using Titled for this since it's a great and easy tool to work with.
+
+The most **IMPORTANT** considerations here are 2:
+
+#### "How you split the map layers"
+Since this will affect if the layers go over or below the player sprint.
+
+#### The "LAYERS NAME CONVENTION"
+This is coming to replace all the collisions and maps data saved in the DB, instead of that we will be using the same JSON map files to load all that information based on which layers are considered for collisions, which ones for change-points, and how they will behave according to the player.
+
+Note, layers name convention are used for both server and client.
+
+From this we have the following conventions:
+- **"collisions"** > any layer with this in the name will be used to create blocks used for collisions in the server side.
+- **"change-points"** > any layer with this in the name should only have tiles are going to be used as change-points in the server side.
+- **"over-player"** > any layer with this in the name will get an incremental depth in the client side, this way the layer will be affected by the layers order in the file, but also all of these will be over the player. For example, if you have 5 layers, and the 3rd and 5th in the list have "over-player" in the name the layers will get the following depth in Phaser: `L1 = depth 0, L2 = depth 0, L3 = depth 1, L4 = depth 0, L5 = depth 2` > where the player sprite will have depth 0 and go over all the other layers, the L3 and 5 will be over the player.
+
+At this time you can use multiple images to create your maps, we will optimize everything after the maps were ready.
+
