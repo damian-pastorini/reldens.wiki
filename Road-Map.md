@@ -1,23 +1,18 @@
 ## Phase 1 - Basic game features
 
-#### Release 3.x
-* Implement chat.
-* Improve graphics.
-* A good re-factorization in which we will try to make a better clean integration for Colyseus + Phaser, and also we will try to fix all the @TODO's marked over time.
-
-#### Release 4.x
-* Make visible the player name above the player.
+#### Releases 3.x
+* Interface modifications to show the player data.
 * Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.
-* Make visible the health bar on the interface.
-* Implement collision between players (almost done actually since collisions are already working).
-* Implement attacks (including short and long distance, like punch and bullets).
 * Implement enemies entity.
 * Implement non-player characters entity.
-
-#### Release 5.x
+* Implement collision between players (almost done actually since collisions are already working).
+* Implement attacks (including short and long distance, like punch and bullets).
 * Implement items system.
 * Implement equipment system (equip will be an specific item type).
+
+#### Release 4.x
 * Re-implement Facebook and Google login.
+* Analyze and implement "Quests" system.
 
 
 ***
@@ -42,7 +37,6 @@
 ## Phase 3 - Platform backend and new features
 
 #### Release 6.x
-* Analyze and implement "Quests" system.
 * Create server administration system, the back-end for the game and move all the game configurations to the database.
 * Implement users permissions system.
 
