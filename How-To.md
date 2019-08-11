@@ -55,4 +55,6 @@ Just with that you should be able to run the game with your new scene.
 
 ### 4 - Configure change points
 
+The change points are defined in a table in the database, and to create a change-point you need to know the tile-index where it was specified in the map file. How to get the index? Well... If you are using Tiled it will give to you the tile position/the coordinates, let's say "39,19" (x,y) in a 48x28 tiles map (this will be our ReldensTown map, 39,19 is the door on the blue house), if you take that and do the math: `tileIndex = y * mapW + x` > `19 * 48 + 39` you will get the index `951` which is the value you will see for our change-point in the database.
+
 ### 5 - Configure return positions
