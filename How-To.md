@@ -53,6 +53,6 @@ Since the stage at we are with the project you have two options here:
 
 Just with that you should be able to run the game with your new scene.
 
-#### 4 - Configure change points
+### 4 - Configure change points
 
-#### 5 - Configure return positions
+### 5 - Configure return positions
