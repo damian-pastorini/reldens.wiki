@@ -1,6 +1,7 @@
 ## Coming soon!
 
 #### Next release (3.1.0):
++ Fix two known issues: chat form submit will get you out of the game sometimes, and improve the chat messages saved in the database to avoid recurring system long messages.
 + Interface modifications to show the player data.
 + Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.
 
