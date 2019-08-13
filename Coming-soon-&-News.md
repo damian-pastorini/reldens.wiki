@@ -2,9 +2,9 @@
 
 #### Next release (3.1.0):
 + Fix two known issues: chat form submit will get you out of the game sometimes, and improve the chat messages saved in the database to avoid recurring system long messages. **[DONE]**.
-+ Fix chat interface to stop player moving on arrow key press and allow users to use arrows normally in the chat (player should move only if your input focus is the main game and not the chat input. **[WIP]**
-+ Interface modifications to show the player data.
++ Added enter press to focus on the chat **[DONE]**
 + Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.
++ Interface modifications to show the player data.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
