@@ -3,7 +3,7 @@
 #### Next release (3.1.0):
 + Fix two known issues: chat form submit will get you out of the game sometimes, and improve the chat messages saved in the database to avoid recurring system long messages. **[DONE]**.
 + Added enter press to focus on the chat. **[DONE]**.
-+ Improve registration error messages. **[WIP]**.
++ Improve registration error messages. **[PENDING: fix will come with Colyseus 0.11]**.
 + Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.
 + Interface modifications to show the player data.
 
