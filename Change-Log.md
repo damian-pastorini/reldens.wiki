@@ -1,3 +1,12 @@
+### 3.0.1
++ Changed favicon.
++ Fixed Chat UI issue.
++ Modified chat colors.
++ Fixed chat messages save and optimized system messages.
++ Included enter press to focus the chat.
++ Pending registration error messages fix.
++ Included room name validation.
+
 ### 3.0.0
 + Fixed old TODO's and removed unused code.
 + Upgraded Colyseus 0.10.x.
