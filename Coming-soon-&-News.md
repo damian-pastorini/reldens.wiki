@@ -1,8 +1,6 @@
 ## Coming soon!
 
 #### Next release (3.1.0):
-+ Fix two known issues: chat form submit will get you out of the game sometimes, and improve the chat messages saved in the database to avoid recurring system long messages. **[DONE]**.
-+ Added enter press to focus on the chat. **[DONE]**.
 + Improve registration error messages. **[PENDING: fix will come with Colyseus 0.11]**.
 + Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.**[WORK IN PROGRESS]**.
 + Interface modifications to show the player data.
@@ -10,6 +8,9 @@
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
+
+#### August 16, 2019:
+Small release with a few fixes, I've got tired about that issue with the input submitting the form and result in logged out users.
 
 #### August 11, 2019:
 Version 3 is here!!! Give it a try: https://reldens.herokuapp.com and don't forget to check the new documentation: https://github.com/damian-pastorini/reldens/wiki/Installation and https://github.com/damian-pastorini/reldens/wiki/How-To
