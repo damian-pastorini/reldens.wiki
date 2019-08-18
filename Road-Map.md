@@ -1,8 +1,8 @@
 ## Phase 1 - Basic game features
 
 #### Releases 3.x
-* Interface modifications to show the player data.
 * Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.
+* Interface modifications to show the player data.
 * Implement enemies entity.
 * Implement non-player characters entity.
 * Implement collision between players (almost done actually since collisions are already working).
