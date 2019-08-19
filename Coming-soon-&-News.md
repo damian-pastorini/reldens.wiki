@@ -10,7 +10,7 @@
 ## News!
 
 #### August 18, 2019:
-The issue with the form been submitted is gone but now doing tests found another issue with the room chats not been sent. I've also fixed / added the proper room error handler for when the client get a disconnection error, now the game will automatically drop the client into the login page.
+The issue with the form been submitted is gone but now doing tests found another issue with the room chats not been sent. I've also fixed / added the proper room error handler for when the client get a disconnection error, now the game will automatically drop the client into the login page. All this was released under v3.0.2.
 
 #### August 16, 2019:
 Small release with a few fixes, I've got tired about that issue with the input submitting the form and result in logged out users.
