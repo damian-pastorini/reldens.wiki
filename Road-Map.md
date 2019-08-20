@@ -12,7 +12,8 @@
 
 #### Release 4.x
 * Re-implement Facebook and Google login.
-* Analyze and implement "Quests" system.
+* Implement "Quests" system.
+* Path finder implementation and controllers configuration options (show/hide and actions).
 
 
 ***
