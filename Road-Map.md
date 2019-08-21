@@ -13,7 +13,8 @@
 #### Release 4.x
 * Re-implement Facebook and Google login.
 * Implement "Quests" system.
-* Path finder implementation and controllers configuration options (show/hide and actions).
+* Implement path finder, this will allow: the controllers configuration options (show/hide and actions) since we won't be limiting the use of the app in devices with keyboard, and mainly to create "area"/"agro" enemies.
+* Implement classes and sub-classes with class path relation (configurable). (whiteblXKToday nice suggestion 👍 )
 
 
 ***
