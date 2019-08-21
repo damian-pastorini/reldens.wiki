@@ -2,8 +2,8 @@
 
 #### Next release (3.1.0):
 + Improve registration error messages. **[PENDING: fix will come with Colyseus 0.11]**.
-+ Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.**[WORK IN PROGRESS]**.
-+ Interface modifications to show the player data.
++ Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.**[DONE]**.
++ Interface modifications to show the player data.**[WORK IN PROGRESS]**.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
