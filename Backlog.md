@@ -13,3 +13,4 @@ Note: this backlog will be implemented over the releases.
 
 * Modify code structure, rename "objects" folder to "modules" and create sub-folders for more visible code type.
 * Create new classes and split the current ones to get decoupled functionalities: data entities, user interface handler, etc.
+* Replace Promises by async/await to clean up the code and avoid Promises callbacks hell.
