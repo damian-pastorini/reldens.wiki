@@ -8,6 +8,8 @@ Note: this backlog will be implemented over the releases.
 * Add example animations (doors and river).
 * Add scenes music.
 * Add environmental sound.
+* Upgrade Colyseus to last version.
+* Upgrade Phaser to last version.
 
 ### Code modifications and known issues:
 
