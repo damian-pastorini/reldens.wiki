@@ -3,12 +3,13 @@
 #### Releases 3.x
 * Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.
 * Interface modifications to show the player data.
-* Implement enemies entity.
 * Implement non-player characters entity.
 * Implement collision between players (almost done actually since collisions are already working).
+* Implement enemies entity.
 * Implement attacks (including short and long distance, like punch and bullets).
 * Implement items system.
 * Implement equipment system (equip will be an specific item type).
+* Code improvements and modifications ([see the backlog](https://github.com/damian-pastorini/reldens/wiki/Backlog)).
 
 #### Release 4.x
 * Re-implement Facebook and Google login.
