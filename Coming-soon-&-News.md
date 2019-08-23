@@ -1,13 +1,14 @@
 ## Coming soon!
 
-#### Next release (3.1.0):
+#### Next release (3.2.0):
 + Improve registration error messages. **[PENDING: fix will come with Colyseus 0.11]**.
-+ Implement player stats like: HP, MP, attack, defense, dodge, speed, etc.**[DONE]**.
-+ Interface modifications to show the player data.**[WORK IN PROGRESS]**.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
+
+#### August 23, 2019:
+New v3.1.1 released! Improved the DataLink class, implemented the player-stats base feature and applied some minor modifications. In the next release I'll upgrade Colyseus and Phaser to be able to include the pending fixes for the registration messages. The next new features will be NPC's, collisions between players, enemies and short distance attacks!
 
 #### August 18, 2019:
 The issue with the form been submitted is gone but now doing tests found another issue with the room chats not been sent. I've also fixed / added the proper room error handler for when the client get a disconnection error, now the game will automatically drop the client into the login page. All this was released under v3.0.2.
