@@ -2,6 +2,11 @@
 
 #### Next release (3.2.0):
 + Improve registration error messages. **[PENDING: fix will come with Colyseus 0.11]**.
++ Upgrade Colyseus and Phaser.
++ Implement non-player characters entity.
++ Implement collision between players (almost done actually since collisions are already working).
++ Implement enemies entity.
++ Implement short distance attacks.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
