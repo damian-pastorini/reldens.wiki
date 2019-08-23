@@ -1,8 +1,8 @@
 ## Coming soon!
 
 #### Next release (3.2.0):
-+ Improve registration error messages. **[PENDING: fix will come with Colyseus 0.11]**.
-+ Upgrade Colyseus and Phaser.
++ Improve registration error messages.
++ Upgrade Colyseus and Phaser. **[WORK IN PROGRESS]**
 + Implement non-player characters entity.
 + Implement collision between players (almost done actually since collisions are already working).
 + Implement enemies entity.
