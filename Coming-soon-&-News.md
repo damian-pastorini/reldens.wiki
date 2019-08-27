@@ -13,7 +13,7 @@
 
 ## News!
 
-#### August 28, 2019:
+#### August 27, 2019:
 Huge architecture modifications in coming! After upgrade Colyseus to 0.11 I've realized that the app architecture is getting a mess, so before continue I'll restructure everything.
 
 #### August 25, 2019:
