@@ -13,6 +13,9 @@
 
 ## News!
 
+#### August 28, 2019:
+Huge architecture modifications in coming! After upgrade Colyseus to 0.11 I've realized that the app architecture is getting a mess, so before continue I'll restructure everything.
+
 #### August 25, 2019:
 New v3.1.2 released to include some fixes for issues with the stats interface.
 
