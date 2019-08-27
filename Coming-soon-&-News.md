@@ -1,8 +1,9 @@
 ## Coming soon!
 
 #### Next release (3.2.0):
++ Architecture modification. **[WIP]**
++ Upgrade Colyseus and Phaser. **[DONE]**
 + Improve registration error messages.
-+ Upgrade Colyseus and Phaser. **[WORK IN PROGRESS]**
 + Implement non-player characters entity.
 + Implement collision between players (almost done actually since collisions are already working).
 + Implement enemies entity.
