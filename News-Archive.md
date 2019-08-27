@@ -1,3 +1,16 @@
+#### August 18, 2019:
+The issue with the form been submitted is gone but now doing tests found another issue with the room chats not been sent. I've also fixed / added the proper room error handler for when the client get a disconnection error, now the game will automatically drop the client into the login page. All this was released under v3.0.2.
+
+#### August 16, 2019:
+Small release with a few fixes, I've got tired about that issue with the input submitting the form and result in logged out users.
+
+#### August 11, 2019:
+Version 3 is here!!! Give it a try: https://reldens.herokuapp.com and don't forget to check the new documentation: https://github.com/damian-pastorini/reldens/wiki/Installation and https://github.com/damian-pastorini/reldens/wiki/How-To
+Hope you like it!
+
+#### August 1, 2019:
+Prepare your self! Today I've pushed a lot of changes! Fully modified the database and fixed some issues with the tilesets with animations.
+
 #### July 30, 2019:
 Just finished with the new graphics! Still need to do some minor fixes and some tests but I hope to release v3 next weekend! I will update the documentation since there are a lot of changes everywhere and be careful because the database structure along with all the test data will change (I'll create the migration scripts over next days). If time allow it the new site will be release as well.
 
