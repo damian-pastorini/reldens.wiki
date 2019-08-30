@@ -1,3 +1,6 @@
+#### August 23, 2019:
+New v3.1.1 released! Improved the DataLink class, implemented the player-stats base feature and applied some minor modifications. In the next release I'll upgrade Colyseus and Phaser to be able to include the pending fixes for the registration messages. The next new features will be NPC's, collisions between players, enemies and short distance attacks!
+
 #### August 18, 2019:
 The issue with the form been submitted is gone but now doing tests found another issue with the room chats not been sent. I've also fixed / added the proper room error handler for when the client get a disconnection error, now the game will automatically drop the client into the login page. All this was released under v3.0.2.
 
