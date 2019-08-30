@@ -29,6 +29,7 @@
 * Including full documentation.
 * Code examples.
 * Showroom.
+* Publish on Patreon check ads implementation.
 
 
 ***
