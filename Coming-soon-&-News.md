@@ -4,13 +4,16 @@
 + New architecture. **[WIP](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs "New architecture")**
 + Upgrade Colyseus (0.11.x) and Phaser (3.x). **[DONE]**
 + Improve registration error messages.
-+ Add forgot password feature.
 + Add scene label in the database and the scene name in the game, and an option in the game config file to show/hide the scene label.
+
+#### And following in 4.x:
++ Add forgot password feature.
 + Add example animations (doors and river).
 + Implement non-player characters entity.
 + Implement collision between players (almost done actually since collisions are already working).
 + Implement enemies entity.
 + Implement short distance attacks.
+
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
