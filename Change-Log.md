@@ -1,3 +1,12 @@
+### 3.1.2
++ Fixed stats interface contents issue.
++ Included comments and notes.
+
+### 3.1.1
++ Optimized DataLink class and re-implemented.
++ Included new feature player-stats, for now static values in the server, for each user and visible in the client interface.
++ Applied minor fixes like the loading for the homepage forms submit.
+
 ### 3.0.1
 + Changed favicon.
 + Fixed Chat UI issue.
