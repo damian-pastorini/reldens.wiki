@@ -36,9 +36,10 @@
 
 ## Phase 3 - Platform backend and new features
 
-#### Release 6.x
+#### Release 5.x
 * Create server administration system, the back-end for the game and move all the game configurations to the database.
 * Implement users permissions system.
+
 
 
 ***
@@ -50,4 +51,6 @@
 * Create features in order to make the platform available only for non-developers to use it.
 * I'm still thinking if will be worth it to move to TS (looking for help to do this).
 * Implement client side prediction to avoid possible lag issues.
+* Add scenes music.
+* Add environmental sound.
 
