@@ -1,15 +1,13 @@
 ## Phase 1 - Basic game features
 
-#### Releases 3.x
+#### Releases 4.x
+* New architecture, code improvements and optimizations ([see the backlog](https://github.com/damian-pastorini/reldens/wiki/Backlog)).
 * Implement non-player characters entity.
 * Implement collision between players (almost done actually since collisions are already working).
 * Implement enemies entity.
 * Implement attacks (including short and long distance, like punch and bullets).
 * Implement items system.
 * Implement equipment system (equip will be an specific item type).
-* Code improvements and modifications ([see the backlog](https://github.com/damian-pastorini/reldens/wiki/Backlog)).
-
-#### Release 4.x
 * Re-implement Facebook and Google login.
 * Implement "Quests" system.
 * Implement path finder, this will allow: the controllers configuration options (show/hide and actions) since we won't be limiting the use of the app in devices with keyboard, and mainly to create "area"/"agro" enemies.
