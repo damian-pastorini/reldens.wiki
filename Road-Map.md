@@ -1,7 +1,7 @@
 ## Phase 1 - Basic game features
 
 #### Releases 4.x
-* New architecture, code improvements and optimizations.
+* New architecture, code improvements and optimizations ([see the new architecture specs page](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs)).
 * Implement non-player characters entity.
 * Implement collision between players (almost done actually since collisions are already working).
 * Implement enemies entity.
