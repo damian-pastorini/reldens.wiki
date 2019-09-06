@@ -19,6 +19,9 @@
 
 ## News!
 
+#### September 6, 2019:
+You need to check what's coming in V4! [New Architecture Doc](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs)
+
 #### August 30, 2019:
 Alright! Crazy stuff is coming! I've decided to stop working on v3.x and go strike to v4.0.0. I'm working on a full restructure of the code, much more clean, clear and optimized.
 
