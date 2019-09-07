@@ -1,8 +1,8 @@
 * Upgrade Colyseus to last version 0.11.x. **[DONE]**
 * Upgrade Phaser to last version 3.x. **[DONE]**
 * Modify code structure: now we will have two main folders "pub" just for the client index and assets, and "src" for every single module. The modules will be divided in features which will be independent and contain the full code related, so in a single folder you will find both client and server side classes. **[DONE]**
-* Implementing Sequelize ORM. **[WORK IN PROGRESS]**
-* Modify the current classes and create new ones to get decoupled functionalities. For example, the "player-server" class would have an "entity" property which will be the Sequelize Model, then a "body" property that will contain the physics body, a "sync" property that will be the player Schema (which will handle the sync with the client), etc. At the same time and related to the previous item, the same module will have a "player-client" class which will have an "engine" property for the player updates and so on.
+* Implement a query builder (Knex JS), or an ORM (Sequelize), or both (Objection). **[WORK IN PROGRESS]**
+* Modify the current classes and create new ones to get decoupled functionalities. For example, the "player-server" class would have an "entity" property which will be the ORM Model, then a "body" property that will contain the physics body, a "sync" property that will be the player Schema (which will handle the sync with the client), etc. At the same time and related to the previous item, the same module will have a "player-client" class which will have an "engine" property for the player updates and so on.
 * Replace Promises by async/await to clean up the code and avoid Promises callbacks hell. **[ALMOST DONE]**
 * Add forgot password feature.
 * Add scene label in the database and the scene name in the game, and an option in the game config file to show/hide the scene label.
