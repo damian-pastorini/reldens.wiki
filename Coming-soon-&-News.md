@@ -1,7 +1,7 @@
 ## Coming soon!
 
 #### Next release (4.0.0):
-+ New architecture. **[WIP](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs "New architecture")**
++ New architecture. **[**[WIP](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs "New architecture")**]**
 + Upgrade Colyseus (0.11.x) and Phaser (3.x). **[DONE]**
 + Improve registration error messages. **[DONE]**
 + Add scene label in the database and the scene name in the game.**[DONE]**
