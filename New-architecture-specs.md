@@ -7,5 +7,6 @@
 * Replace Promises by async/await to clean up the code and avoid Promises callbacks hell. **[ALMOST DONE]**
 * Add server side validation to check if all the basic configurations are available (like database access), and if not then redirect to a setup page.
 * Add forgot password feature.
-* Add scene label in the database and the scene name in the game, and an option in the game config file to show/hide the scene label.
+* Add scene label in the database and the scene name in the game. **[DONE]**
+* Add an option in the game config file to show/hide the scene label.
 * Add example animations (doors and river).
