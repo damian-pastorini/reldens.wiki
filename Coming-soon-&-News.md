@@ -6,7 +6,6 @@
 + Improve registration error messages. **[DONE]**
 + Add scene label in the database and the scene name in the game.**[DONE]**
 + Add an option in the game config file to show/hide the scene label.
-
 #### And following in 4.x:
 + Add forgot password feature.
 + Add example animations (doors and river).
@@ -19,6 +18,9 @@
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
+
+#### September 14, 2019:
+V4 is closer than ever! A LOT of changes coming, Objection JS is been amazing and easy to use! Code is getting cleaner as ever! Very excited to get this release soon!
 
 #### September 6, 2019:
 You need to check what's coming in V4! [New Architecture Doc](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs)
