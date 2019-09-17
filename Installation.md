@@ -26,6 +26,8 @@ Note, as how db-migrate works, now you could also create your own migration scri
 
 https://db-migrate.readthedocs.io/en/latest/Getting%20Started/commands/#scoping
 
+NOTE: if you have issues with the database setup in MariaDB is possible that could because the JSON fields type, or the chat FK's. This issues are going to be fixed in V4 (soon to come).
+
 ## Clone and install
 
 - Run the following commands:
