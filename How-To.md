@@ -48,11 +48,9 @@ For example: if you have 5 layers, and the 3rd and 5th in the list have "over-pl
 
 Any layer with this in the name should only have tiles are going to be used as change-points in the server side.
 
+
 At this time if you used multiple images to create your maps, you will need to merge them in one, for that you can check optimize steps below.
 
-**EXAMPLE**
-
-Let's say you start to create a new map based in the
 
 ### 2 - Optimize the map!
 
