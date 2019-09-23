@@ -7,8 +7,11 @@ In order to install the database now you have two options:
 1 - Import the installation SQL file directly in your database (using any client or 3rd party app). You will find the installation file in the project root /migrations/production/reldens-install-v4.0.0.sql.
 
 2 - Make sure you have Knex globally:
+
 `npm install knex -g`
+
 And then run the migration command: 
+
 `$ npm run install-db`
 
 
