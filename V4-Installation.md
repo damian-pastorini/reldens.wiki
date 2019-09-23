@@ -8,7 +8,7 @@ In order to install the database now you have two options:
 
 2 - Make sure you have Knex globally:
 
-`npm install knex -g`
+`$ npm install knex -g`
 
 And then run the migration command: 
 
