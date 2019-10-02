@@ -19,22 +19,13 @@
 
 ## News!
 
+#### October 2, 2019:
+A lot of fixes were already applied in V4! Chat is now a fully loaded feature. Between the next steps I'll change the pending configurable hardcoded values and implement the custom events and callbacks.
+
 #### September 22, 2019:
 Our last updates: https://www.dwdeveloper.com/reldens-mmorpg-platform-v4-coming-soon/
 
 #### September 14, 2019:
 V4 is closer than ever! A LOT of changes coming, Objection JS is been amazing and easy to use! Code is getting cleaner as ever! Very excited to get this release soon!
-
-#### September 6, 2019:
-You need to check what's coming in V4! [New Architecture Doc](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs)
-
-#### August 30, 2019:
-Alright! Crazy stuff is coming! I've decided to stop working on v3.x and go strike to v4.0.0. I'm working on a full restructure of the code, much more clean, clear and optimized.
-
-#### August 27, 2019:
-Huge architecture modifications in coming! After upgrade Colyseus to 0.11 I've realized that the app architecture is getting a mess, so before continue I'll restructure everything.
-
-#### August 25, 2019:
-New v3.1.2 released to include some fixes for issues with the stats interface.
 
 #### [Looking for old news?](https://github.com/damian-pastorini/reldens/wiki/News-Archive)
