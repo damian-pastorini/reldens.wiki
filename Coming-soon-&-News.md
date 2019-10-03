@@ -15,6 +15,7 @@
 #### And following in 4.x:
 + Add forgot password feature.
 + Re-implement Facebook and Google login.
+
 ... and much more.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
