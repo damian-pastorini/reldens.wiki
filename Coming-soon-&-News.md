@@ -6,14 +6,16 @@
 + Improve registration error messages. **[DONE]**
 + Add scene label in the database and the scene name in the game.**[DONE]**
 + Add an option in the game config file to show/hide the scene label.
-#### And following in 4.x:
-+ Add forgot password feature.
 + Add example animations (doors and river).
 + Implement non-player characters entity.
 + Implement collision between players (almost done actually since collisions are already working).
 + Implement enemies entity.
 + Implement short distance attacks.
 
+#### And following in 4.x:
++ Add forgot password feature.
++ Re-implement Facebook and Google login.
+... and much more.
 
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
