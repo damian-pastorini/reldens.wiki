@@ -5,7 +5,7 @@
 + Upgrade Colyseus (0.11.x) and Phaser (3.x). **[DONE]**
 + Improve registration error messages. **[DONE]**
 + Add scene label in the database and the scene name in the game.**[DONE]**
-+ Add an option in the game config file to show/hide the scene label.
++ Add an option in the game config file to show/hide the scene label.**[DONE]**
 + Add example animations (doors and river).
 + Implement non-player characters entity.
 + Implement collision between players (almost done actually since collisions are already working).
