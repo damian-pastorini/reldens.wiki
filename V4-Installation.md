@@ -14,4 +14,5 @@ And then run the migration command:
 
 `$ npm run install-db`
 
-
+### IMPORTANT:
+If you have any issues with this version please ping me on Discord, it could be related to missing configurations in the database for which I can provide a new dump, or it could be related to the Parcel-Babel fixes (since async/await is been used now in the client side classes and we need Pollyfill to make it work).
