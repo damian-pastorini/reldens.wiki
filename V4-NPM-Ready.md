@@ -61,9 +61,9 @@ appServer.start().then(() => {
 
 `node_modules/reldens/migrations/production/reldens-install-v4.0.0.sql`
 
-Or you can give it a try to Knex migrations:
+Or you can give it a try to Knex migrations `IMPORTANT: I've been having some issues trying the following using knex so if you can just deploy the SQL install file that will be easier for you`:
 
-Copy the `knexfile.js.sample` from `node_modules/reldens/knexfile.js.sample` into your project root folder as `/knexfile.js`, and run `$ npm install knex` and after install Knex then run `$ knex migrate:up --env production`
+Copy the `knexfile.js.sample` from `node_modules/reldens/knexfile.js.sample` into your project root folder as `/knexfile.js`, and run `$ npm install knex && npm install mysql` and after install Knex then run `$ knex migrate:up --env production`
 
 8. Setup your `.env` file, you can copy the sample one from `./node_modules/reldens/.env.sample`.
 
