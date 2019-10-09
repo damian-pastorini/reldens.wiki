@@ -9,12 +9,16 @@ The steps will be:
 1. Clone the project and checkout the `v4.0.0.0-npm-setup-v1` branch.
 2. Get into the project folder and run `$ npm link`, this command will make the project available as if it was really installed using NPM.
 3. Get out of the cloned project folder and create a new folder anywhere outside (I've called it "my-first-npm-test"), so in my case my test structure ended up like:
-```/my-first-reldens-test
+```
+/my-first-reldens-test
 /my-first-reldens-test/reldens-cloned > this is the repository cloned folder
-/my-first-reldens-test/my-first-npm-test```
+/my-first-reldens-test/my-first-npm-test
+```
+
 4 - Get into the `my-first-npm-test` folder, and run `$ npm link reldens`, which will put reldens available.
 5 - Create a simple index.js file, and put the following:
-```// required the module:
+```
+// required the module:
 const ReldensServer = require('reldens');
 // create a server instance passing the current root:
 let appServer = new ReldensServer({projectRoot: __dirname, installSkeleton: true});
@@ -29,9 +33,12 @@ appServer.start().then(() => {
     console.log('INFO - SERVER UP AND RUNNING!');
 }).catch((err) => {
     console.log('ERROR - Server error:', err);
-});```
+});
+```
+
 6 - Create a package.json file like:
-```{
+```
+{
     "name": "reldens-test",
     "version": "0.1.0",
     "description": "Reldens - Test",
@@ -49,6 +56,7 @@ appServer.start().then(() => {
     }
 }
 ```
+
 7. Run `$ npm start`
 
 That should be all!
