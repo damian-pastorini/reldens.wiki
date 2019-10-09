@@ -16,6 +16,7 @@ The steps will be:
 ```
 
 4 - Get into the `my-first-npm-test` folder, and run `$ npm link reldens`, which will put reldens available.
+
 5 - Create a simple index.js file, and put the following:
 ```
 // required the module:
