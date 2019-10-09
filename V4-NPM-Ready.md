@@ -57,6 +57,16 @@ appServer.start().then(() => {
 }
 ```
 
-7. Run `$ npm start`
+7. You need to prepare the database, so you can get the full SQL file from:
 
-That should be all!
+`node_modules/reldens/migrations/production/reldens-install-v4.0.0.sql`
+
+Or you can give it a try to Knex migrations:
+
+Copy the `knexfile.js.sample` from `node_modules/reldens/knexfile.js.sample` into your project root folder as `/knexfile.js`, and run `$ npm install knex` and after install Knex then run `$ knex migrate:up --env production`
+
+8. Setup your `.env` file, you can copy the sample one from `./node_modules/reldens/.env.sample`.
+
+9. Run `$ npm start`
+
+FINALLY! That should be all! I'm just realizing what a mess I did because NPM, in any case most of these steps can be really simplified by using some scripts, but for now, this is what I've got.
