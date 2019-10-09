@@ -15,9 +15,8 @@ The steps will be:
 /my-first-reldens-test/my-first-npm-test
 ```
 
-4 - Get into the `my-first-npm-test` folder, and run `$ npm link reldens`, which will put reldens available.
-
-5 - Create a simple index.js file, and put the following:
+4. Get into the `my-first-npm-test` folder, and run `$ npm link reldens`, which will put reldens available.
+5. Create a simple index.js file, and put the following:
 ```
 // required the module:
 const ReldensServer = require('reldens');
@@ -37,7 +36,7 @@ appServer.start().then(() => {
 });
 ```
 
-6 - Create a package.json file like:
+6. Create a package.json file like:
 ```
 {
     "name": "reldens-test",
