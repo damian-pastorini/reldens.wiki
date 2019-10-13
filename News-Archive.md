@@ -1,3 +1,9 @@
+#### September 22, 2019:
+Our last updates: https://www.dwdeveloper.com/reldens-mmorpg-platform-v4-coming-soon/
+
+#### September 14, 2019:
+V4 is closer than ever! A LOT of changes coming, Objection JS is been amazing and easy to use! Code is getting cleaner as ever! Very excited to get this release soon!
+
 #### September 6, 2019:
 You need to check what's coming in V4! [New Architecture Doc](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs)
 
