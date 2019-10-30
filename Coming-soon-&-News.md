@@ -6,8 +6,8 @@
 + Improve registration error messages. **[DONE]**
 + Add scene label in the database and the scene name in the game.**[DONE]**
 + Add an option in the game config file to show/hide the scene label.**[DONE]**
-+ Add example animations (doors and river).**[WIP]**
-+ Implement non-player characters entity.
++ Add example animations (doors and river).**[DONE]**
++ Implement non-player characters entity.**[WIP]**
 + Implement collision between players (almost done actually since collisions are already working).
 + Implement enemies entity.
 + Implement short distance attacks.
@@ -21,6 +21,9 @@
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
+
+#### October 30, 2019:
+Some time without pushing any updates here, so: A LOT of improvements has been pushed in the different branches that have PRs opened about to be merged in the v4.0.0 branch. I'm focused on get the project NPM ready (getting some help to review that implementation), but also adding new features and keep adding stuff with the mind that it has to work as well when it gets merged in the NPM branch. As soon that's ready I'll update the documentation include some videos and examples.
 
 #### October 13, 2019:
 I'm doing some work in parallel, in between I decide and finish with the NPM implementation [v4.0.0-npm-setup-v1](https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1), I've started to do some small progress on the other pending features. This way we will keep up on the new features without getting behind because the code structure modifications for NPM which are slower and have small impact on the platform features itself. So the last updates in the v4 branch are now the tilesets animations (river is moving 😄). The next feature will be the doors example, along with the NPC's implementation since both will be implemented as "objects with actions on collision", but for this I'm also thinking on implement a new button/controller (like space bar OR click while you are in the "action area"), to run the action.
