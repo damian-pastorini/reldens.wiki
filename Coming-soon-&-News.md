@@ -22,6 +22,9 @@
 
 ## News!
 
+#### November 1, 2019:
+Finally I've got some amazing help! Thanks [@Seiyria](https://github.com/seiyria) for your time! Now: all the latest updates were merged into the [NPM branch](https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1) as from this day I'll only focus on clean up the architecture. The final structure is still been decided but considering the events implementation I would even probably extract all the example code, configurations and assets into a new repository. So this is going to be a huge change, also the code quality will be improved a lot. The good part is that the branch is going to always work, I don't have the minimal intention of push something that would break the current functionality. Please be patient, it will worth it! 😄 
+
 #### October 30, 2019:
 Some time without pushing any updates here, so: A LOT of improvements has been pushed in the different branches that have PRs opened about to be merged in the v4.0.0 branch. I'm focused on get the project NPM ready (getting some help to review that implementation), but also adding new features and keep adding stuff with the mind that it has to work as well when it gets merged in the NPM branch. As soon that's ready I'll update the documentation include some videos and examples.
 
