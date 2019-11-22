@@ -22,6 +22,9 @@
 
 ## News!
 
+#### November 23, 2019:
+If you like to try [V4 NPM Ready](https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1), the you should try it with this test repo: [https://github.com/damian-pastorini/reldens-game-test](https://github.com/damian-pastorini/reldens-game-test). Though progress has been slow over this month, a lot of optimizations and changes were been applied. I'm trying to focus on the events to get the features working an much better way.
+
 #### November 1, 2019:
 Finally I've got some amazing help! Thanks [@Seiyria](https://github.com/seiyria) for your time! Now: all the latest updates were merged into the [NPM branch](https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1) as from this day I'll only focus on clean up the architecture. The final structure is still been decided but considering the events implementation I would even probably extract all the example code, configurations and assets into a new repository. So this is going to be a huge change, also the code quality will be improved a lot. The good part is that the branch is going to always work, I don't have the minimal intention of push something that would break the current functionality. Please be patient, it will worth it! 😄 
 
