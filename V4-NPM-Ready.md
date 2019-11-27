@@ -10,51 +10,32 @@ The steps will be:
 2. Get into the project folder and run `$ npm link`, this command will make the project available as if it was really installed using NPM.
 3. Get out of the cloned project folder and create a new folder anywhere outside (I've called it "my-first-npm-test"), so in my case my test structure ended up like:
 ```
-/my-first-reldens-test
-/my-first-reldens-test/reldens-cloned > this is the repository cloned folder
-/my-first-reldens-test/my-first-npm-test
+/my-reldens-game
+/my-reldens-game/reldens-cloned > this is the repository cloned folder
+/my-reldens-game/my-first-npm-test
 ```
 
-4. Get into the `my-first-npm-test` folder, and run `$ npm link reldens`, which will put reldens available.
-5. Create a simple index.js file, and put the following:
-```
-// required the module:
-const ReldensServer = require('reldens');
-// create a server instance passing the current root:
-let appServer = new ReldensServer({projectRoot: __dirname, installSkeleton: true});
-// setup as you need:
-appServer.events.on('serverConfigFeaturesReady', (serverManager, configProcessor) => {
-    console.log('INFO - Events test serverConfigFeaturesReady success!');
-    // console.log(serverManager, configProcessor);
-});
-// run the server!
-console.log('Server starting...');
-appServer.start().then(() => {
-    console.log('INFO - SERVER UP AND RUNNING!');
-}).catch((err) => {
-    console.log('ERROR - Server error:', err);
-});
-```
-
+4. Get into the `my-first-npm-test` folder, and run `$ npm link reldens`, which will make reldens available.
+5. Copy the sample index.js file from /node_modules/reldens/theme/project-index.js.sample into my-first-npm-test/index.js.
 6. Create a package.json file like:
 ```
 {
-    "name": "reldens-test",
-    "version": "0.1.0",
-    "description": "Reldens - Test",
-    "main": "index.js",
-    "scripts": {
-        "start": "node ."
-    },
-    "engines": {
-        "node": "10.15.1"
-    },
-    "author": "XXXXXX",
-    "license": "MIT",
-    "dependencies": {
-        "reldens": "^4.0.0"
-    }
+  "name": "reldens-skeleton",
+  "version": "0.1.0",
+  "description": "Reldens - Skeleton",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ."
+  },
+  "engines": {
+    "node": "13.1.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "reldens": "^4.0.0"
+  }
 }
+
 ```
 
 7. You need to prepare the database, so you can get the full SQL file from:
@@ -67,6 +48,7 @@ Copy the `knexfile.js.sample` from `node_modules/reldens/knexfile.js.sample` int
 
 8. Setup your `.env` file, you can copy the sample one from `./node_modules/reldens/.env.sample`.
 
-9. Run `$ npm start`
+9. Run `$ npm start` or `$ node .`, the project should start normally and you should be able to register / login in the game. AFTER you login for the first time you will note the missing example NPC and doors, that's because you need to specify the theme custom classes, and for that matter there's a file copied automatically into your project, check: theme/packages/server.js if you have this file you can go and edit your index file and remove the comments from the lines where the customClasses are imported and pass as properties to the server manager.
+
 
 FINALLY! That should be all! I'm just realizing what a mess I did because NPM, in any case most of these steps can be really simplified by using some scripts, but for now, this is what I've got.
