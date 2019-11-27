@@ -48,7 +48,9 @@ Copy the `knexfile.js.sample` from `node_modules/reldens/knexfile.js.sample` int
 
 8. Setup your `.env` file, you can copy the sample one from `./node_modules/reldens/.env.sample`.
 
-9. Run `$ npm start` or `$ node .`, the project should start normally and you should be able to register / login in the game. AFTER you login for the first time you will note the missing example NPC and doors, that's because you need to specify the theme custom classes, and for that matter there's a file copied automatically into your project, check: theme/packages/server.js if you have this file you can go and edit your index file and remove the comments from the lines where the customClasses are imported and pass as properties to the server manager.
+9. Run `$ npm install`.
+
+10. Run `$ npm start` or `$ node .`, the project should start normally and you should be able to register / login in the game. AFTER you login for the first time you will note the missing example NPC and doors, that's because you need to specify the theme custom classes, for this matter there's a file copied automatically into your project, check: theme/packages/server.js if you have this file you can go and edit your index file and remove the comments from the lines where the customClasses are imported and pass as properties to the server manager.
 
 
 FINALLY! That should be all! I'm just realizing what a mess I did because NPM, in any case most of these steps can be really simplified by using some scripts, but for now, this is what I've got.
