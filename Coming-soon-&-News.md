@@ -22,6 +22,9 @@
 
 ## News!
 
+#### November 27, 2019:
+Check the updates on the [V4 NPM Ready Installation](https://github.com/damian-pastorini/reldens/wiki/V4-NPM-Ready).
+
 #### November 23, 2019:
 If you like to try [V4 NPM Ready](https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1), the you should try it with this test repo: [https://github.com/damian-pastorini/reldens-game-test](https://github.com/damian-pastorini/reldens-game-test). Though progress has been slow over this month, a lot of optimizations and changes were been applied. I'm trying to focus on the events to get the features working an much better way.
 
