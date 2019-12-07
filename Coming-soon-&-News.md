@@ -1,5 +1,9 @@
 ## Coming soon!
 
+#### Last updates on:
+* [V4 NPM Ready](https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1)
+* [V4 NPM Ready Installation](https://github.com/damian-pastorini/reldens/wiki/V4-NPM-Ready).
+
 #### Next release (4.0.0):
 + New architecture. **[**[WIP](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs "New architecture")**]**
 + Upgrade Colyseus (0.11.x) and Phaser (3.x). **[DONE]**
@@ -21,10 +25,6 @@
 #### [Check our full Road Map here!](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map "Road Map")
 
 ## News!
-
-#### Last updates on:
-* [V4 NPM Ready](https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1)
-* [V4 NPM Ready Installation](https://github.com/damian-pastorini/reldens/wiki/V4-NPM-Ready).
 
 #### December 3, 2019:
 Alright! The new structure is (I think) finally stable, the new event manager is already handling a lot of stuff and all features and game-objects are implementing it. Now is time to finish and improve the pending basic features: finish with NPCs, players collisions, short distance attacks, items system. Hopefully this shouldn't take as much as you may think since collisions with walls and NPCs are already working so collisions with players is just another condition to add. The goal is to release v4 on Jan 1 2020, or maybe Dec 31 😄 
