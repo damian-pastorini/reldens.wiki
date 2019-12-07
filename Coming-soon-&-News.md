@@ -1,7 +1,7 @@
 ## Coming soon!
 
 #### Last updates on:
-* [V4 NPM Ready](https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1)
+* [V4 NPM Ready](https://github.com/damian-pastorini/reldens/tree/v4.0.0)
 * [V4 NPM Ready Installation](https://github.com/damian-pastorini/reldens/wiki/V4-NPM-Ready).
 
 #### Next release (4.0.0):
