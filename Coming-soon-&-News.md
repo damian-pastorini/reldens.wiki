@@ -26,6 +26,9 @@
 
 ## News!
 
+#### December 8, 2019:
+Clean up in progress! Old branches were removed, we only have the v4.0.0 branch for the last updates. With the next update the NPC flow will be finished and a general dynamic UI will be implemented.
+
 #### December 3, 2019:
 Alright! The new structure is (I think) finally stable, the new event manager is already handling a lot of stuff and all features and game-objects are implementing it. Now is time to finish and improve the pending basic features: finish with NPCs, players collisions, short distance attacks, items system. Hopefully this shouldn't take as much as you may think since collisions with walls and NPCs are already working so collisions with players is just another condition to add. The goal is to release v4 on Jan 1 2020, or maybe Dec 31 😄 
 
