@@ -11,10 +11,10 @@
 + Add scene label in the database and the scene name in the game.**[DONE]**
 + Add an option in the game config file to show/hide the scene label.**[DONE]**
 + Add example animations (doors and river).**[DONE]**
-+ Implement non-player characters entity.**[WIP]**
-+ Implement collision between players (almost done actually since collisions are already working).
-+ Implement enemies entity.
++ Implement non-player characters entity.**[DONE]**
++ Implement collision between players.**[WIP]**
 + Implement short distance attacks.
++ Implement enemies entity.
 
 #### And following in 4.x:
 + Add forgot password feature.
