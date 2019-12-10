@@ -1,8 +1,8 @@
 Alright! 
 
-Here are the steps to run the project with the new NPM-ready branch:
+Here are the steps to run the project with the new V4 NPM-ready branch:
 
-https://github.com/damian-pastorini/reldens/tree/v4.0.0-npm-setup-v1
+https://github.com/damian-pastorini/reldens/tree/v4.0.0
 
 The steps will be:
 
