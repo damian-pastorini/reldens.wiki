@@ -1,3 +1,10 @@
+#### UPDATE!
+The version 4.0.0-beta.0 version was published on NPM so I will be updating this documentation over the next days.
+
+https://www.npmjs.com/package/reldens
+
+
+
 Alright! 
 
 Here are the steps to run the project with the new V4 NPM-ready branch:
