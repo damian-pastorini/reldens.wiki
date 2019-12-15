@@ -2,6 +2,8 @@
 
 #### Last updates on:
 * [V4 NPM Ready Installation](https://github.com/damian-pastorini/reldens/wiki/V4-NPM-Ready).
+* [NPM Package](https://www.npmjs.com/package/reldens).
+
 
 #### Next release (4.0.0):
 + New architecture. **[**[DONE](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs "New architecture")**]**
