@@ -1,20 +1,19 @@
 ## Coming soon!
 
 #### Last updates on:
-* [V4 NPM Ready](https://github.com/damian-pastorini/reldens/tree/v4.0.0)
 * [V4 NPM Ready Installation](https://github.com/damian-pastorini/reldens/wiki/V4-NPM-Ready).
 
 #### Next release (4.0.0):
-+ New architecture. **[**[WIP](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs "New architecture")**]**
++ New architecture. **[**[DONE](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs "New architecture")**]**
 + Upgrade Colyseus (0.11.x) and Phaser (3.x). **[DONE]**
 + Improve registration error messages. **[DONE]**
 + Add scene label in the database and the scene name in the game.**[DONE]**
 + Add an option in the game config file to show/hide the scene label.**[DONE]**
 + Add example animations (doors and river).**[DONE]**
 + Implement non-player characters entity.**[DONE]**
-+ Implement collision between players.**[WIP]**
-+ Implement short distance attacks.
-+ Implement enemies entity.
++ Implement collision between players.**[DONE]**
++ Implement short distance attacks.**[DONE]**
++ Implement enemies entity.**[WIP]**
 
 #### And following in 4.x:
 + Add forgot password feature.
