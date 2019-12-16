@@ -1,6 +1,9 @@
 ## v4.0.x
 Subscribe to our YouTube Channel! https://www.youtube.com/channel/UCnzvNeMPzJS1gIJ1AvkAp7Q
 
+Latest updates:
+https://www.youtube.com/watch?v=8zKi1D0EdII
+
 ## v3.0.x
 
 ### + Multiplayer game basics
