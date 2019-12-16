@@ -27,6 +27,9 @@
 
 ## News!
 
+#### December 16, 2019:
+Great news! The NPM package is working! https://www.npmjs.com/package/reldens V4.0.0-beta.6 is the last release. This will make installation and implementation so much easier! I'll be updating the documentation over the next days and update the dev.reldens server to reflect all the last changes. After this I'll finish with the pending features for the V4.0.0 release.
+
 #### December 8, 2019:
 Clean up in progress! Old branches were removed, we only have the v4.0.0 branch for the last updates. With the next update the NPC flow will be finished and a general dynamic UI will be implemented.
 
