@@ -1,12 +1,14 @@
 Since v4.x we migrated all the storage management to be done by [Objection JS](https://vincit.github.io/objection.js/) which is based on [Knex JS](http://knexjs.org).
 
-Because of that we were able to replace the old db-migrate implementation by [Knex Migrations](http://knexjs.org/#Migrations).
+Because of that we were able to replace the old `db-migrate` implementation by [Knex Migrations](http://knexjs.org/#Migrations).
 
 In order to install the database now you have two options:
 
 1 - Import the installation SQL file directly in your database (using any client or 3rd party app). You will find the installation file in the project root /migrations/production/reldens-install-v4.0.0.sql.
 
-2 - Make sure you have Knex globally:
+2 - Use Knex:
+
+Make sure you have it globally:
 
 `$ npm install knex -g`
 
