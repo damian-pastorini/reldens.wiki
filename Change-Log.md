@@ -1,3 +1,17 @@
+### 4.0.0-beta.6
++ Full code refactor, events oriented implementation and since the platform requires both server and client side code the created packages were grouped by modules (this could be quite different from the normal modules/packages where you will find all the server or client side code together in different packages).
++ Objection JS implementation for storage entities and Knex for migrations.
++ Chat fully implemented and configurable (global, private or by-room messages).
++ Player stats and HP affected by attacks.
++ Maps animations.
++ Players collisions.
++ Players short distance attacks.
++ Game over event.
++ Basic NPM that reacts with a message.
++ Base for users interface.
++ A lot of new configurations in the storage.
++ A lot of bug fixes and performance improvements.
+
 ### 3.1.2
 + Fixed stats interface contents issue.
 + Included comments and notes.
