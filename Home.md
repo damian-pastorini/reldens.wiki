@@ -12,8 +12,10 @@ When I've started to see all the required stuff that I'd needed to learn and all
 ## Don't forget to visit!
 
 * [Coming soon & News!](https://github.com/damian-pastorini/reldens/wiki/Coming-soon-&-News)
-* [Change Log](https://github.com/damian-pastorini/dwdgame/wiki/Change-Log)
-* [Installation](https://github.com/damian-pastorini/dwdgame/wiki/Installation)
 * [Check our Road Map](https://github.com/damian-pastorini/dwdgame/wiki/Road-Map)
+* [Change Log](https://github.com/damian-pastorini/dwdgame/wiki/Change-Log)
+
+
+
 
 #### [by DwD](https://www.dwdeveloper.com/)
