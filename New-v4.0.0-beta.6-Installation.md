@@ -14,7 +14,7 @@ First let's go for the code, the easiest way, checkout the example!
 - Checkout the sample skeleton app from: https://github.com/damian-pastorini/reldens-game-test
 - Change the configuration files contents: `.env` and `knexfile.js`, in both cases the main changes should be for the database connection and probably your server URL.
 - Go NPM crazy! 😄 run `npm install`
-- Unless you get any issues.... that's it.
+- Unless you get any issues.... that's it! Run `npm start` and be happy!
 
 The alternative is:
 - Run `npm install reldens`
