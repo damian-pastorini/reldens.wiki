@@ -1,12 +1,13 @@
 ## Coming soon!
 
 #### Last updates on:
-* [V4 NPM Ready Installation](https://github.com/damian-pastorini/reldens/wiki/V4-NPM-Ready).
 * [NPM Package](https://www.npmjs.com/package/reldens).
+* [Installation Guide](https://github.com/damian-pastorini/reldens/wiki/New-v4.0.0-beta.6-Installation).
+* [Game Skeleton](https://github.com/damian-pastorini/reldens-game-test)
 
 
 #### Next release (4.0.0):
-+ New architecture. **[**[DONE](https://github.com/damian-pastorini/reldens/wiki/New-architecture-specs "New architecture")**]**
++ New architecture. **[DONE]**
 + Upgrade Colyseus (0.11.x) and Phaser (3.x). **[DONE]**
 + Improve registration error messages. **[DONE]**
 + Add scene label in the database and the scene name in the game.**[DONE]**
@@ -20,6 +21,8 @@
 #### And following in 4.x:
 + Add forgot password feature.
 + Re-implement Facebook and Google login.
++ Items system.
++ Quests system.
 
 ... and much more.
 
