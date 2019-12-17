@@ -10,5 +10,5 @@
 ***
 
 
-* [Vagrant Setup](https://github.com/damian-pastorini/reldens/wiki/Vagrant-Configuration)
+* [Vagrant Help](https://github.com/damian-pastorini/reldens/wiki/Vagrant-Configuration)
 * [About the project](https://github.com/damian-pastorini/reldens/wiki/About-the-project)
