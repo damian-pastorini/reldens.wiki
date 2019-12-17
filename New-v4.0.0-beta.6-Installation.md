@@ -16,6 +16,10 @@ First let's go for the code, the easiest way, checkout the example!
 - Go NPM crazy! 😄 run `npm install`
 - Unless you get any issues.... that's it.
 
+The alternative is:
+- Run `npm install reldens`
+- Create the `.env` configuration file manually (I think you could avoid the Knex file if you don't pretend to use the migrations, see below).
+- Require the module and provide the parameters as specified in the skeleton example (see https://github.com/damian-pastorini/reldens-game-test/blob/master/index.js).
 
 ## Storage
 
