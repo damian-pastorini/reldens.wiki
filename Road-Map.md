@@ -3,7 +3,7 @@
 #### Releases 4.x
 * New architecture, code improvements and optimizations.
 * Implement non-player characters entity.
-* Implement collision between players (almost done actually since collisions are already working).
+* Implement collision between players.
 * Implement enemies entity.
 * Implement attacks (including short and long distance, like punch and bullets).
 * Implement items system.
