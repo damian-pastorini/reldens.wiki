@@ -1,3 +1,24 @@
+# V4.0.0-beta.6 Installation Process
+
+
+### About this document
+
+In general the process could be strait forward without any issues but I'll describe different options on each step so you can choose what makes you feel comfortable.
+Considering this is a full-platform you will need the code and a database (for now only MySQL is supported).
+
+
+## Project Root
+
+First let's go for the code, the easiest way, checkout the example!
+
+- Checkout the sample skeleton app from: https://github.com/damian-pastorini/reldens-game-test
+- Change the configuration files contents: `.env` and `knexfile.js`, in both cases the main changes should be for the database connection and probably your server URL.
+- Go NPM crazy! 😄 run `npm install`
+- Unless you get any issues.... that's it.
+
+
+## Storage
+
 Since v4.x we migrated all the storage management to be done by [Objection JS](https://vincit.github.io/objection.js/) which is based on [Knex JS](http://knexjs.org).
 
 Because of that we were able to replace the old `db-migrate` implementation by [Knex Migrations](http://knexjs.org/#Migrations).
