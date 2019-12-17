@@ -1,8 +1,8 @@
 ## Coming soon!
 
 #### Last updates on:
-* [NPM Package](https://www.npmjs.com/package/reldens).
-* [Installation Guide](https://github.com/damian-pastorini/reldens/wiki/New-v4.0.0-beta.6-Installation).
+* [NPM Package](https://www.npmjs.com/package/reldens)
+* [Installation Guide](https://github.com/damian-pastorini/reldens/wiki/New-v4.0.0-beta.6-Installation)
 * [Game Skeleton](https://github.com/damian-pastorini/reldens-skeleton)
 
 
