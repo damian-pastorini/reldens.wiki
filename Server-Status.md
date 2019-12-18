@@ -1,5 +1,3 @@
 
-The servers are temporally down until we finish the maintenance and upgrade:
+The servers are up and running:
 https://dev.reldens.com / https://reldens.herokuapp.com
-
-Sorry for the inconvenience! 
