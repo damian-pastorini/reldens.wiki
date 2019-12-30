@@ -30,6 +30,9 @@
 
 ## News!
 
+#### December 30, 2019:
+Probably last update of the year! I'm happy with all the progress and how the app is looking 😄. Next push will the respawn areas and the enemies entity (which for now will only have short distance attacks), this is taking a bit longer but it will be ready soon. The fixes for the know issues are already available in the beta.7 branch which will be the first release on 2020.
+
 #### December 16, 2019:
 Great news! The NPM package is working! https://www.npmjs.com/package/reldens V4.0.0-beta.6 is the last release. This will make installation and implementation so much easier! I'll be updating the documentation over the next days and update the dev.reldens server to reflect all the last changes. After this I'll finish with the pending features for the V4.0.0 release.
 
