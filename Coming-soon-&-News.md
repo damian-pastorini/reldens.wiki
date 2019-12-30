@@ -16,7 +16,7 @@
 + Implement non-player characters entity.**[DONE]**
 + Implement collision between players.**[DONE]**
 + Implement short distance attacks.**[DONE]**
-+ Implement enemies entity.**[WIP]**
++ Implement respawn areas and enemies entity.**[WIP]**
 
 #### And following in 4.x:
 + Add forgot password feature.
