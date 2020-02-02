@@ -30,13 +30,8 @@
 
 ## News!
 
-#### January 19, 2020:
-Hello everyone!!! Quick update! I've been pushing some fixes and new features on the beta 7 branch, but I had to take a pause for a few days which will probably take some more time since my son just born on Jan 15, so now I'm starting with the "dad project" :D I'll keep you posted as soon I get back on Reldens!
+#### February 2, 2020:
+Progress is been made! I will soon push a new video on the last features and fixes! Between the new features included in the beta.7 now we have pathfinder! It still can be improved but already you can use click-to-go. We also have enemies! And they will follow you to hit you using the pathfinder. There are other fixes for animations and NPC's behaviors. Will keep you posted soon!
 
-#### January 15, 2020:
-Dante's Day!
-
-#### January 7, 2020:
-Good by 2019! What an year... Crazy right? So here we are 2020! Let's go for it! What's new so far? A lot already! All the movement and animations issues were fixed and I'm close to push beta.7! With this beta we will have respawn areas and for start static Enemies! Yeah! Finally some mobs to fight with (beside players can already attack each other). Next thing for next beta.8 will be a pathfinder for enemies movement and on click movement (so you could configure the platform to hide the controllers) between other cool stuff. I really hope to get a stable version released soon!
 
 #### [Looking for old news?](https://github.com/damian-pastorini/reldens/wiki/News-Archive)
