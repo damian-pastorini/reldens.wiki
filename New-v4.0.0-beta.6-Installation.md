@@ -1,4 +1,4 @@
-# V4.0.0-beta.6 Installation Process
+# Version >= V4.0.0-beta.6 Installation Process
 
 
 ### About this document
