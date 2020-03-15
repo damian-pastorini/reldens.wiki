@@ -2,15 +2,15 @@
 
 #### Releases 4.x
 * New architecture, code improvements and optimizations.
-* Implement non-player characters entity.
-* Implement collision between players.
-* Implement enemies entity.
-* Implement attacks (including short and long distance, like punch and bullets).
+* Implement non-player characters entity. **[DONE]**
+* Implement collision between players. **[DONE]**
+* Implement enemies entity. **[DONE]**
+* Implement attacks (including short and long distance, like punch and bullets). **[DONE]**
 * Implement items system.
 * Implement equipment system (equip will be an specific item type).
-* Re-implement Facebook and Google login.
 * Implement "Quests" system.
-* Implement path finder, this will allow: the controllers configuration options (show/hide and actions) since we won't be limiting the use of the app in devices with keyboard, and mainly to create "area"/"agro" enemies.
+* Re-implement Facebook and Google login.
+* Implement path finder, this will allow: the controllers configuration options (show/hide and actions) since we won't be limiting the use of the app in devices with keyboard, and mainly to create "area"/"agro" enemies. **[DONE]**
 * Implement character selection.
 * Implement classes and sub-classes with class path relation (configurable). (whiteblXKToday nice suggestions 👍 )
 * Implement Unit Tests (check Jest: https://jestjs.io/)
