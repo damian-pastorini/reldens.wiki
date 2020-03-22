@@ -29,7 +29,7 @@ Because of that we were able to replace the old `db-migrate` implementation by [
 
 In order to install the database now you have two options:
 
-1 - Import the installation SQL file directly in your database (using any client or 3rd party app). You will find the installation file in the project root /migrations/production/reldens-install-v4.0.0.sql.
+1 - Import the installation SQL file directly in your database (using any client or 3rd party app). You will find the installation file in the project root: `[project root]/node_modules/reldens/migrations/production/reldens-install-v4.0.0.sql`
 
 2 - Use Knex:
 
