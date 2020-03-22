@@ -31,7 +31,7 @@ In order to install the database now you have two options:
 
 1 - Import the installation SQL file directly in your database (using any client or 3rd party app). You will find the installation file in the project root: 
 
-`[project-root]/node_modules/reldens/migrations/production/reldens-install-v4.0.0.sql`
+`[project-root]/node_modules/reldens/migrations/production/`
 
 Or from the repo: https://github.com/damian-pastorini/reldens/tree/master/migrations/production
 
