@@ -33,6 +33,8 @@ In order to install the database now you have two options:
 
 `[project-root]/node_modules/reldens/migrations/production/reldens-install-v4.0.0.sql`
 
+Or from the repo: https://github.com/damian-pastorini/reldens/tree/master/migrations/production
+
 2 - Use Knex:
 
 Make sure you have it globally:
