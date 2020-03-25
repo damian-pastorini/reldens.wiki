@@ -1,3 +1,20 @@
+### 4.0.0-beta.8
++ Long distance attacks, bullets like using physics body.
++ Healer NPC example.
++ Packages upgrade (from Colyseus and Phaser to Objection), and deprecated methods were replaced.
++ Made Bundler optional.
++ Included animations like arrow pointer.
++ Issues fixes and modifications.
+
+### 4.0.0-beta.7
++ Path finder for "click to go" and enemies chase action.
++ NPCs and enemies.
++ PvP and PvE.
++ Respawn areas.
++ New forest map and general animations.
++ Packages upgrades.
++ Issues fixes and code refactor.
+
 ### 4.0.0-beta.6
 + Full code refactor, events oriented implementation and since the platform requires both server and client side code the created packages were grouped by modules (this could be quite different from the normal modules/packages where you will find all the server or client side code together in different packages).
 + Objection JS implementation for storage entities and Knex for migrations.
