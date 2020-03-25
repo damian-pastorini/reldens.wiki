@@ -4,6 +4,16 @@
 Latest updates:
 https://www.youtube.com/watch?v=8zKi1D0EdII
 
+## Current features in v4.0.0-beta-8
++ Chat: to all users, per room and private.
++ Physics engine on server side.
++ Pathfinder.
++ Enemies and respawn areas.
++ NPC's.
++ Attacks (short and long distance).
++ Player stats.
++ PvP and PvE.
+
 ## v3.0.x
 
 ### + Multiplayer game basics
@@ -52,11 +62,4 @@ https://www.youtube.com/watch?v=8zKi1D0EdII
 <img alt="Chat - Global 02" src="https://www.dwdeveloper.com/media/reldens/global-chat-02.png?t2" width="800"/>
 
 
-## Coming soon and work in progress
-
-+ Player stats.
-+ Enemies and NPC's.
-+ Attacks (short and long distance).
-+ Items and equipment.
-
-Make sure to check the full [road map](https://github.com/damian-pastorini/reldens/wiki/Road-Map).
+## Don't forget to checkout the full [road map](https://github.com/damian-pastorini/reldens/wiki/Road-Map)!
