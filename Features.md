@@ -6,6 +6,7 @@ https://www.youtube.com/watch?v=8zKi1D0EdII
 
 ## Coming up on beta-9:
 + Inventory and Items system.
++ Equipment.
 
 ## Current features in v4.0.0-beta-8
 + Chat: to all users, per room and private.
