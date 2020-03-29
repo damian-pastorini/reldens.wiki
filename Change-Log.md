@@ -1,3 +1,10 @@
+### 4.0.0-beta.9
++ Fixed issues #54, #60, #62, #63.
++ Fixed monitor and included authentication.
++ Packages updates.
++ Exported modules @reldens/utils and @reldens/storage.
++ Included SQL script for upgrade from beta.8 to beta.9.
+
 ### 4.0.0-beta.8
 + Long distance attacks, bullets like using physics body.
 + Healer NPC example.
