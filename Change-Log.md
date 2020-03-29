@@ -1,3 +1,7 @@
+### 4.0.0-beta.10
++ Reverted fix for issues #62.
++ Packages updates. 
+
 ### 4.0.0-beta.9
 + Fixed issues #54, #60, #62, #63.
 + Fixed monitor and included authentication.
