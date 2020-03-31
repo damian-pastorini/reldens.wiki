@@ -18,25 +18,11 @@
 
 ## News!
 
+#### March 31, 2020:
+Alright! A new beta was released! v4.0.0-beta.11. I had some issues between beta.8 and 10 that I think should be all fixed by beta.11. Between those now I've been able to decouple the client build process and make it optional, in the reldens-skeleton repository you will find a manual-build branch which is an example on how to make it work by doing the build manually and serving the static client, though the process still can be improved I'm happy that it worked. The next step will be update a bit the documentation and then continue with the items system which is a decoupled project.
+
 #### March 13, 2020:
 Hello everyone! Almost a month without news here! It's been crazy times but I never stopped making progress. Slowly but surely new stuff is coming. Next release will be beta.8 in which you will find long distance attacks, these are bullets like and using a physics body! The related code right now is a quite a mess but it works, the bullets implementation made me re-think how battle events (PvP and PvE) should work along with the attacks, for example don't start a PvE if the bullet never hits the target and the async events I had to wait to run actions that I was running automatically when a short-distance attack started the battle instead. I'll publish this beta over this weekend if possible and will start with the release beta.9 to introduce what I consider the last base-features we need, which are items system, equipment and quests. For last, the beta.9 will probably take me a bit longer, the idea is to implement this features as external packages, yes, I will use these as example of how I will refactor ALL the current modules to make them work as standalone packages, using events and API specifications, so wish me luck and I'll keep you posted!
-
-#### February 19, 2020:
-FINALLY! Beta 7 is up and running! I still need to update the Demo and the Skeleton! But will be done in the next days! NPCs, enemies and path finder is available now, and though it still need a lot of work is working really good so far.
-
-+ New architecture.
-+ Upgrade Colyseus (0.x) and Phaser (3.x).
-+ Improve registration error messages.
-+ Add scene label in the database and the scene name in the game.
-+ Add an option in the game config file to show/hide the scene label.
-+ Add example animations (doors and river).
-+ Implement non-player characters entity.
-+ Implement collision between players.
-+ Implement short distance attacks.
-+ Implement respawn areas and enemies entity.
-
-#### February 2, 2020:
-Progress is been made! I will soon push a new video on the last features and fixes! Between the new features included in the beta.7 now we have pathfinder! It still can be improved but already you can use click-to-go. We also have enemies! And they will follow you to hit you using the pathfinder. There are other fixes for animations and NPC's behaviors. Will keep you posted soon!
 
 
 #### [Looking for old news?](https://github.com/damian-pastorini/reldens/wiki/News-Archive)
