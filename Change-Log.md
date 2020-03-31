@@ -1,3 +1,8 @@
+### 4.0.0-beta.11
++ Applied a proper fix for #62, made the build process optional and created an await class for the process.
++ Minor issues fixes.
++ Packages updates. 
+
 ### 4.0.0-beta.10
 + Reverted fix for issues #62.
 + Packages updates. 
