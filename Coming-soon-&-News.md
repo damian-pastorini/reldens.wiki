@@ -18,6 +18,9 @@
 
 ## News!
 
+#### June 23, 2020:
+WOW! 2 months without any updates! Ok, it's going to worth the wait...
+
 #### April 21, 2020:
 Hello! Is been hard to put time on the project lately but I'm still here! All the last updates are mostly been pushed into a different repository since the inventory systems will be the first fully external integrated module and the beginning of the multi-packages structure. If you like to see the updates on the inventory system you can check https://github.com/damian-pastorini/reldens-items which is a work in progress, so you can have an idea of how it's going but still not a stable version. Hope you like it!
 
