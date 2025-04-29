@@ -1,1 +1,0 @@
-Moved to https://github.com/damian-pastorini/reldens/wiki/New-v4.0.0-beta.x-Installation
